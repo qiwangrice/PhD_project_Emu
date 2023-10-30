@@ -166,6 +166,12 @@ Our pre-built databases and files\scripts used to construct the databases are st
 |[UNITE](https://unite.ut.ee/repository.php) [general fasta v8.3 fungi](https://dx.doi.org/10.15156/BIO/1280049) has been pre-built for Emu v3.0+. This database has not yet been tested or validated with Emu.| `export EMU_PREBUILT_DB='unite-fungi'`|
 |[UNITE](https://unite.ut.ee/repository.php) [general fasta v8.3 all eukaryotes](https://dx.doi.org/10.15156/BIO/1280127) has been pre-built for Emu v3.0+. This database has not yet been tested or validated with Emu.| `export EMU_PREBUILT_DB='unite-all'`|
 
+Our users have also started sharing custom databases. We are happy to share although we will not be verifying or maintaining them. If used, please cite accordingly.
+
+| External Databases	|
+| :-------  |
+|[18S PR2](https://github.com/pr2database/pr2database/releases/tag/v5.0.0) v5.0.0 for protist courtesy of [gitlab issue](https://gitlab.com/treangenlab/emu/-/issues/49)|
+
 
 Then run the following commands:
 
