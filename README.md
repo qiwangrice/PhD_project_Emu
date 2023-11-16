@@ -218,7 +218,9 @@ Our gracious user community has started developing scripts to enhance the perfor
 
 - [coatofarms](https://github.com/gbouras13/coatofarms): a pipeline wrapper for emu, which included QC and krona plot generation (Bouras)
 - [script to parse Silva taxonomy](https://github.com/gbouras13/coatofarms/blob/main/parse_silva_output.py): parses taxonomic lineages with the ";" delimiter, as provided by Silva. (Bouras)
-full citation: Bouras, George: coatofarms: An ONT Long-read 16S Snakemake and Snaketool pipeline using Emu. https://github.com/gbouras13/coatofarms. https://doi.org/10.5281/zenodo.8353861
+
+Citations:
+- Bouras, George: coatofarms: An ONT Long-read 16S Snakemake and Snaketool pipeline using Emu. https://github.com/gbouras13/coatofarms. https://doi.org/10.5281/zenodo.8353861
 
 
 ### System Requirements
