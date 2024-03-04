@@ -1,3 +1,12 @@
+# WE HAVE MOVED TO GITHUB!
+## https://github.com/treangenlab/emu
+## This GitLab repository will no longer be maintained. Please see the [Emu github](https://github.com/treangenlab/emu) for updates and to report issues/requests.
+<br>
+<br>
+<br>
+
+
+
 ## Emu: species-level taxonomic abundance for full-length 16S reads
 
 
